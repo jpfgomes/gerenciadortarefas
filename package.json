@@ -1,0 +1,23 @@
+{
+  "name": "cli-tarefas-mvc-prisma-ts-mongo",
+  "version": "1.0.0",
+  "description": "CLI de gerenciamento de tarefas (MVC + Prisma + TypeScript + MongoDB)",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prisma:generate": "prisma generate",
+    "prisma:push": "prisma db push",
+    "prisma:studio": "prisma studio"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.13",
+    "prisma": "^5.19.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}
